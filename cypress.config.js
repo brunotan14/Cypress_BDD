@@ -5,6 +5,7 @@ const { createEsbuildPlugin } = require("@badeball/cypress-cucumber-preprocessor
 
 
 module.exports = defineConfig({
+  projectId: 'obz4yo',
   e2e: {
     reporter: 'cypress-mochawesome-reporter',
     reporterOptions: {

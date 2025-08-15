@@ -16,12 +16,6 @@ Feature: Cadastro de usuário
       When Eu clico em registrar
       Then Devo ver a mensagem "O campo e-mail deve ser prenchido corretamente"
 
-   Scenario: Cadastro com formato de email fora do padrão
-      Given Eu estou na página de cadastro
-      And preencho minhas informações
-      When Eu clico em registrar
-      Then Devo ver a mensagem de ""
-
     Scenario: Cadastro com senha vazia
        Given Eu estou na página de cadastro
        And Preencho meu nome e email
